@@ -1,0 +1,14 @@
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/bin/Debug/net10.0/tryNullableValueTypes
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/bin/Debug/net10.0/tryNullableValueTypes.deps.json
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/bin/Debug/net10.0/tryNullableValueTypes.runtimeconfig.json
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/bin/Debug/net10.0/tryNullableValueTypes.dll
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/bin/Debug/net10.0/tryNullableValueTypes.pdb
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/tryNullableValueTypes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/tryNullableValueTypes.AssemblyInfoInputs.cache
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/tryNullableValueTypes.AssemblyInfo.cs
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/tryNullableValueTypes.csproj.CoreCompileInputs.cache
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/tryNullableValueTypes.dll
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/refint/tryNullableValueTypes.dll
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/tryNullableValueTypes.pdb
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/tryNullableValueTypes.genruntimeconfig.cache
+/Users/oreoncz/Documents/csharp/nullableTypyDoucko/tryNullableValueTypes/obj/Debug/net10.0/ref/tryNullableValueTypes.dll

@@ -1,0 +1,14 @@
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/bin/Debug/net10.0/Samostud
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/bin/Debug/net10.0/Samostud.deps.json
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/bin/Debug/net10.0/Samostud.runtimeconfig.json
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/bin/Debug/net10.0/Samostud.dll
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/bin/Debug/net10.0/Samostud.pdb
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/Samostud.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/Samostud.AssemblyInfoInputs.cache
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/Samostud.AssemblyInfo.cs
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/Samostud.csproj.CoreCompileInputs.cache
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/Samostud.dll
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/refint/Samostud.dll
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/Samostud.pdb
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/Samostud.genruntimeconfig.cache
+/Users/oreoncz/Documents/csharp/samostud3/Samostud/obj/Debug/net10.0/ref/Samostud.dll

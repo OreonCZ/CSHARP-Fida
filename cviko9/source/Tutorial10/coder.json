@@ -1,0 +1,13 @@
+{
+  "name": "Jan Novak",
+  "age": 25,
+  "address": {
+    "city": "Ostrava",
+    "street": "Hlavni 15"
+  },
+  "skills": [
+    "C#",
+    "SQL",
+    "JavaScript"
+  ]
+}

@@ -1,0 +1,4 @@
+interface IBird : ISoundEmitter
+{
+    
+}

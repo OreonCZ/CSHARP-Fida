@@ -1,0 +1,4 @@
+interface ISoundEmitter
+{
+    void MakeSound();    
+}

@@ -1,0 +1,7 @@
+Typ,ID,Název,Datum a čas,Trvání (min),Místo,URL,Kontakt
+Pracovní,E001,Meeting s klientem,2024-11-15T10:00:00,60,Budova B,,
+Osobní,E002,Oběd s přáteli,2024-11-16T12:30:00,,,,Pepa Novák
+Online,E003,Webinář C#,2024-11-17T09:00:00,90,,https://meeting.com/webinar,
+Pracovní,E004,Porada týmu,2024-11-15T14:00:00,45,Zasedací místnost A,,
+Osobní,E005,Narozeniny,2024-11-18T18:00:00,180,,,Zuzana Nová
+Online,E006,Check-in call,2024-11-19T09:30:00,30,,https://zoom.us/j/12345,

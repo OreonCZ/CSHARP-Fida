@@ -1,0 +1,14 @@
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/bin/Debug/net10.0/kelvin1
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/bin/Debug/net10.0/kelvin1.deps.json
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/bin/Debug/net10.0/kelvin1.runtimeconfig.json
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/bin/Debug/net10.0/kelvin1.dll
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/bin/Debug/net10.0/kelvin1.pdb
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/kelvin1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/kelvin1.AssemblyInfoInputs.cache
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/kelvin1.AssemblyInfo.cs
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/kelvin1.csproj.CoreCompileInputs.cache
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/kelvin1.dll
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/refint/kelvin1.dll
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/kelvin1.pdb
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/kelvin1.genruntimeconfig.cache
+/Users/oreoncz/Documents/csharp/kelvin1cs/kelvin1/obj/Debug/net10.0/ref/kelvin1.dll

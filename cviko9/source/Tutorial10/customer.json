@@ -1,0 +1,16 @@
+{
+  "name": "Jan",
+  "age": 30,
+  "contact-email": "jan@vsb.cz",
+  "is-alive": true,
+  "orders": [
+    {
+      "name": "Dort",
+      "price": 400
+    },
+    {
+      "name": "Koláč",
+      "price": 20.5
+    }
+  ]
+}

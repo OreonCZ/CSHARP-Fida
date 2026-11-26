@@ -1,0 +1,14 @@
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/bin/Debug/net10.0/Cviko2
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/bin/Debug/net10.0/Cviko2.deps.json
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/bin/Debug/net10.0/Cviko2.runtimeconfig.json
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/bin/Debug/net10.0/Cviko2.dll
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/bin/Debug/net10.0/Cviko2.pdb
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/Cviko2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/Cviko2.AssemblyInfoInputs.cache
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/Cviko2.AssemblyInfo.cs
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/Cviko2.csproj.CoreCompileInputs.cache
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/Cviko2.dll
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/refint/Cviko2.dll
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/Cviko2.pdb
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/Cviko2.genruntimeconfig.cache
+/Users/oreoncz/Documents/csharp/cvikoParse2/Cviko2/obj/Debug/net10.0/ref/Cviko2.dll

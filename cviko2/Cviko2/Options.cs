@@ -1,0 +1,7 @@
+public enum ParseIntOption
+{
+    NONE = 0,
+    ALLOW_WHITESPACES = 1,
+    ALLOW_NEGATIVE_NUMBERS = 2,
+    IGNORE_INVALID_CHARACTERS = 3
+}

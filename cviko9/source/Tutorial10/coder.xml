@@ -1,0 +1,18 @@
+<Person>
+    <Name>Jan Novak</Name>
+    <Age>25</Age>
+    <Address>
+        <City>Ostrava</City>
+        <Street>Hlavni 15</Street>
+    </Address>
+    <Contacts>
+        <Contact>
+            <Email>jan@example.com</Email>
+            <Phone>123456789</Phone>
+        </Contact>
+        <Contact>
+            <Email>petr@example.com</Email>
+            <Phone>987654321</Phone>
+        </Contact>
+    </Contacts>
+</Person>

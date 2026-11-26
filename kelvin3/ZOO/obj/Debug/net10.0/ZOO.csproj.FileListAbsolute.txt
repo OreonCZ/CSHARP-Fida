@@ -1,0 +1,11 @@
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/bin/Debug/net10.0/ZOO.deps.json
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/bin/Debug/net10.0/ZOO.dll
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/bin/Debug/net10.0/ZOO.pdb
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/obj/Debug/net10.0/ZOO.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/obj/Debug/net10.0/ZOO.AssemblyInfoInputs.cache
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/obj/Debug/net10.0/ZOO.AssemblyInfo.cs
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/obj/Debug/net10.0/ZOO.csproj.CoreCompileInputs.cache
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/obj/Debug/net10.0/ZOO.dll
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/obj/Debug/net10.0/refint/ZOO.dll
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/obj/Debug/net10.0/ZOO.pdb
+/Users/oreoncz/Documents/csharp/kelvin3/ZOO/obj/Debug/net10.0/ref/ZOO.dll

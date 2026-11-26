@@ -1,0 +1,11 @@
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/bin/Debug/net10.0/VehiclesLibrary.deps.json
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/bin/Debug/net10.0/VehiclesLibrary.dll
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/bin/Debug/net10.0/VehiclesLibrary.pdb
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/obj/Debug/net10.0/VehiclesLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/obj/Debug/net10.0/VehiclesLibrary.AssemblyInfoInputs.cache
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/obj/Debug/net10.0/VehiclesLibrary.AssemblyInfo.cs
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/obj/Debug/net10.0/VehiclesLibrary.csproj.CoreCompileInputs.cache
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/obj/Debug/net10.0/VehiclesLibrary.dll
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/obj/Debug/net10.0/refint/VehiclesLibrary.dll
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/obj/Debug/net10.0/VehiclesLibrary.pdb
+/Users/oreoncz/Documents/csharp/test2/VehiclesLibrary/obj/Debug/net10.0/ref/VehiclesLibrary.dll

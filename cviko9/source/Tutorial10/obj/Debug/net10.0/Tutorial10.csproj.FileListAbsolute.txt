@@ -1,0 +1,14 @@
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/bin/Debug/net10.0/Tutorial10
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/bin/Debug/net10.0/Tutorial10.deps.json
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/bin/Debug/net10.0/Tutorial10.runtimeconfig.json
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/bin/Debug/net10.0/Tutorial10.dll
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/bin/Debug/net10.0/Tutorial10.pdb
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/Tutorial10.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/Tutorial10.AssemblyInfoInputs.cache
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/Tutorial10.AssemblyInfo.cs
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/Tutorial10.csproj.CoreCompileInputs.cache
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/Tutorial10.dll
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/refint/Tutorial10.dll
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/Tutorial10.pdb
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/Tutorial10.genruntimeconfig.cache
+/Users/oreoncz/Documents/csharp/cviko9/source/Tutorial10/obj/Debug/net10.0/ref/Tutorial10.dll

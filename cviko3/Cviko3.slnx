@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Cviko3/" />
+  <Project Path="Cviko3/Cviko3.csproj" />
+  <Project Path="Database/Database.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+Jablka B1
+FoodItem
+10.11.2024; 500
+Matematika B1
+Schoolbook
+Matematika; 1; 01.09.2020
+Chléb B2
+FoodItem
+01.11.2024; 1000
+Jan Novák B2
+PersonalCard
+Jan Novák; 000101/1234; Svobodný
+Mléko B2
+FoodItem
+05.11.2024; 1000

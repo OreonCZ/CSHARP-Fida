@@ -1,0 +1,14 @@
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/bin/Debug/net10.0/cviko10
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/bin/Debug/net10.0/cviko10.deps.json
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/bin/Debug/net10.0/cviko10.runtimeconfig.json
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/bin/Debug/net10.0/cviko10.dll
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/bin/Debug/net10.0/cviko10.pdb
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/cviko10.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/cviko10.AssemblyInfoInputs.cache
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/cviko10.AssemblyInfo.cs
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/cviko10.csproj.CoreCompileInputs.cache
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/cviko10.dll
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/refint/cviko10.dll
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/cviko10.pdb
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/cviko10.genruntimeconfig.cache
+/Users/oreoncz/Documents/csharp/cviko10/cviko10/obj/Debug/net10.0/ref/cviko10.dll
