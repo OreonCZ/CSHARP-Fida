@@ -1,4 +1,0 @@
-/Users/oreoncz/Documents/csharp/cviko6/cviko6/obj/Debug/net10.0/cviko6.GeneratedMSBuildEditorConfig.editorconfig
-/Users/oreoncz/Documents/csharp/cviko6/cviko6/obj/Debug/net10.0/cviko6.AssemblyInfoInputs.cache
-/Users/oreoncz/Documents/csharp/cviko6/cviko6/obj/Debug/net10.0/cviko6.AssemblyInfo.cs
-/Users/oreoncz/Documents/csharp/cviko6/cviko6/obj/Debug/net10.0/cviko6.csproj.CoreCompileInputs.cache
